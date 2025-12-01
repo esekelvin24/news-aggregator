@@ -190,6 +190,17 @@ Unit test was written to test the service layer of this app, to check kindly run
 
 Ensure Docker & Docker Compose are installed.
 
+1. Ensure you have rename the .env.example to .env
+2. Update your API keys inside `.env` or you can use mine gotten from the .env.example
+
+   NYT_API_KEY=
+
+   OPENNEWS_API_KEY=
+
+   GUARDIAN_API_KEY=
+
+   NEWSAPI_API_KEY=
+
 ### Start Containers:
 
 Go to the project root directory and run the command below
